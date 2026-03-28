@@ -22,8 +22,7 @@ const App = () => {
     })
   }
   return (
-    <div className='bg-gray-900 overflow-auto text-white p-4 h-screen '>
-      <h1 className='text-6xl fixed'>{index}</h1>
+    <div className='bg-black overflow-auto text-white p-4 h-screen '>
       <div className='flex flex-wrap gap-4 px-20'>
         {printUserData}
       </div>
